@@ -1,0 +1,8 @@
+{
+  "name": "AIZEN BOT - Telegram Showcase",
+  "description": "Vitrine officielle et aperçu du bot Telegram @Hydro_silverbot (Aizen Bot) avec photo Muken, commandes directes, design épuré et accès instantané.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
